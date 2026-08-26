@@ -1,0 +1,21 @@
+# MATLAB
+*.asv
+*.autosave
+*.m~
+slprj/
+*.slxc
+
+# Octave
+octave-workspace
+
+# Python (figure-rendering helper)
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
